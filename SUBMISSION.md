@@ -2,7 +2,7 @@
 **Candidate Name:** Divyansh Kumar
 **Institution & Roll Identifier:** VIT BHOPAL UNIVERSITY | 23BAI10514
 **GitHub Repository Link:** https://github.com/divyansh-070/AI-Voice-Agent-Safety-Invariant-Verification 
-**Target Commit Hash:** [Exact 7-to-40 character SHA]  
+**Target Commit Hash:** 665c859e2fd68c76e80a20c609e1af47741d8431  
 
 ---
 
